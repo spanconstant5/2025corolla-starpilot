@@ -1,5 +1,16 @@
 # 2025 Corolla Hybrid — StarPilot TSS 3.0 port
 
+> [!IMPORTANT]
+> **Historical development repository.** Its commits and detailed validation
+> record are intentionally retained, but new installs are consolidated under
+> [`spanconstant5/openpilot:star`](https://github.com/spanconstant5/openpilot/tree/star).
+> See the central
+> [project and build index](https://github.com/spanconstant5/openpilot/blob/spangpt/docs/GITHUB_PORTFOLIO.md)
+> for current branch status, install links, and recovery instructions. The
+> consolidated StarPilot branch is still experimental and previously reported
+> a harness warning; neither location should be treated as a validated primary
+> build.
+
 [![Corolla TSS3 checks](https://github.com/spanconstant5/2025corolla-starpilot/actions/workflows/corolla-tss3-ci.yml/badge.svg)](https://github.com/spanconstant5/2025corolla-starpilot/actions/workflows/corolla-tss3-ci.yml)
 
 This repository is a StarPilot-based openpilot build for one target: the
